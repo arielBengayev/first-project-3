@@ -16,9 +16,4 @@ public class HelloController {
         return new ResponseEntity<>("Hello World!", HttpStatus.OK);
     }
 
-    @GetMapping("/bye")
-    public ResponseEntity<?> bye(){
-        return new ResponseEntity<>("bye World!", HttpStatus.OK);
-    }
-
 }
